@@ -13,6 +13,6 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Explicitly ensure dist is tracked
+# Ensure pre-compiled distribution bundles are tracked
 !dist/
 !dist/**
