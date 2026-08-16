@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-base: #0b141a;
+    --surface-panel: #111b21;
+    --surface-chat: #0d1921;
+    --bubble-incoming: #202c33;
+    --bubble-outgoing: #005c4b;
+    --accent-emerald: #25d366;
+  }
+
+  body {
+    background-color: var(--bg-base);
+    color: #e9edef;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Custom Scrollbar for High-Density Triage */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #222e35;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #374248;
+}
+
+/* Chat Wallpaper Micro-Pattern Overlay */
+.chat-canvas-bg {
+  background-color: #0d1921;
+  background-image: radial-gradient(#182229 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Custom Pulsing Badges */
+@keyframes emeraldGlow {
+  0%, 100% { opacity: 1; filter: drop-shadow(0 0 6px rgba(37, 211, 102, 0.6)); }
+  50% { opacity: 0.6; filter: drop-shadow(0 0 2px rgba(37, 211, 102, 0.2)); }
+}
+
+.animate-emerald-glow {
+  animation: emeraldGlow 2.5s infinite ease-in-out;
+}
+
+@keyframes amberAlert {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.75; transform: scale(1.03); }
+}
+
+.animate-amber-alert {
+  animation: amberAlert 1.8s infinite ease-in-out;
+}
